@@ -235,9 +235,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Team
 
-- **Developer** - [Your Name](https://github.com/YOUR_USERNAME)
-- **Designer** - [Designer Name]
-- **Project Manager** - [PM Name]
+- **Developer** - [Nishant Gaikwad](https://github.com/Nishant21Gaikwad)
 
 ## 🙏 Acknowledgments
 
@@ -249,13 +247,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-**Project Link:** [https://github.com/YOUR_USERNAME/CampIn](https://github.com/YOUR_USERNAME/CampIn)
+**Project Link:** [https://github.com/Nishant21Gaikwad/CampIn](https://github.com/Nishant21Gaikwad/CampIn)
 
-**Email:** your.email@university.edu
+**Expo Build:** [Download APK](https://expo.dev/accounts/nishantgaikwad/projects/CampIn/builds/dce34099-1781-42e4-a2d5-00d37b87fb2c)
 
-**Demo Video:** [YouTube Link]
-
-**Live Demo:** [Expo Published Link]
+**Developer:** [Nishant Gaikwad](https://github.com/Nishant21Gaikwad)
 
 ---
 
@@ -264,12 +260,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📱 Download
 
 ### Android APK
-[Download Latest Release](https://github.com/YOUR_USERNAME/CampIn/releases/latest)
+[Download Latest APK](https://expo.dev/accounts/nishantgaikwad/projects/CampIn/builds/dce34099-1781-42e4-a2d5-00d37b87fb2c)
 
-### Try with Expo Go
-```
-exp://u.expo.dev/YOUR_PROJECT_ID
-```
+### GitHub Repository
+[View Source Code](https://github.com/Nishant21Gaikwad/CampIn)
 
 ---
 
