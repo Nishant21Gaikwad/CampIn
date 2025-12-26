@@ -19,17 +19,19 @@
 ### 🔴 CRITICAL ISSUES
 
 #### 1.1 Firebase API Key Exposed in Source Code
-**Severity:** HIGH  
+**Severity:** HIGH ✅ FIXED  
 **Location:** `config/firebase.js` (Lines 13-18)  
-**Issue:** Firebase API keys are hardcoded and visible in source code
+**Issue:** Firebase API keys were hardcoded and visible in source code
 ```javascript
 const firebaseConfig = {
-  apiKey: "AIzaSyC0DJjRk_cgm6g9WjQFnXocHs8JVkhLeRY", // EXPOSED
-  authDomain: "campin-7ca98.firebaseapp.com",
-  projectId: "campin-7ca98",
-  // ... other config
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
+  // ... using environment variables
 };
 ```
+
+**Status:** RESOLVED - API keys now stored in `.env` file (not committed to Git)
 
 **Impact:**
 - API key can be extracted from APK
